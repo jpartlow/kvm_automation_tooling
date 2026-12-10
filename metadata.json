@@ -1,8 +1,8 @@
 {
   "name": "jpartlow-kvm_automation_tooling",
-  "version": "2.8.0",
+  "version": "2.9.0",
   "summary": "KVM virtual machine management",
-  "description": "A bolt project and supporting puppet code for automating KVM virtual machine management for OpenVox development work",
+  "description": "A bolt project and supporting puppet code for automating KVM virtual machine management for OpenVox development work.",
   "author": "Josh Partlow",
   "license": "AGPL-3.0",
   "source": "https://github.com/jpartlow/kvm_automation_tooling",

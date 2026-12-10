@@ -1,5 +1,21 @@
 # Changelog
 
+## 2.9.0 (2026-12-10)
+
+* Remove terraform secureboot handling for alma9/10 deb11
+* Remove brctrl from the libvirt debug task list
+* Try reducing wait for ip timeout on qemu to 600s
+* Update command_spec for alternate ls output
+* Bump openvox_bootstrap req to 1.8.0
+* Fix cloud-init config syntax
+* Pin openvox_bootstrap to >= 1.7.0
+* Drop Debian 11 and test openvox9 in Plan Tests
+* Download packages missing from openvox_artifacts_dir
+* Install pre-release packages from a directory on the controller
+* Regenerate REFERENCE.md
+* Expect openvox_bootstrap 1.6's force_release_package default in specs
+* (ci) Stop installing arm packages in plan workflow
+
 ## 2.8.0 (2026-06-10)
 
 * (plans) Adds openvox9 as an available collection
